@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gourish Kumawat | Portfolio</title>
+    <link rel="stylesheet" href="stlesf.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Gourish Kumawat</h1>
+    <p>Entrepreneur | Management Student | Future Founder</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#project">Startup</a>
+    <a href="#cricket">Cricket</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <div>
+        <h2>About Me</h2>
+        <p>
+            I am a motivated management student with a strong ambition to become a successful entrepreneur.
+            I am passionate about finance, startups, and AI innovation.
+            I aim to build impactful ventures that solve real-world problems.
+        </p>
+        <p><b>Goal:</b> To become a successful entrepreneur.</p>
+    </div>
+
+    <div>
+        <img src="gourish-1.jpg" alt="Gourish">
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <div>
+        <h2>Education</h2>
+
+        <article>
+            <h3>IIM Bangalore</h3>
+            <p>BBA in Digital Business & Entrepreneurship | Ongoing</p>
+        </article>
+
+        <article>
+            <h3>Teoler High School, Jaipur</h3>
+            <p>PCM | 86.2% | Completed 2025</p>
+        </article>
+    </div>
+
+    <div>
+        <img src="education.jpg">
+    </div>
+</section>
+
+<!-- STARTUP -->
+<section id="project">
+    <div>
+        <h2>Vittam Hub (Startup Idea)</h2>
+
+        <article>
+            <p>
+                Vittam Hub is a startup idea focused on helping students understand finance and build wealth.
+                The platform aims to simplify investing, personal finance, and money management using modern tools.
+            </p>
+
+            <p>
+                It will combine learning resources, AI-based guidance, and real-world financial insights
+                to empower users in making smarter financial decisions.
+            </p>
+
+            <p>
+                Currently in the idea phase, the focus is on research, validation, and building a scalable model.
+            </p>
+
+            <p><b>Focus:</b> Finance | Entrepreneurship | AI</p>
+        </article>
+    </div>
+
+    <div>
+        <img src="startup.jpg">
+    </div>
+</section>
+
+<!-- CRICKET -->
+<section id="cricket">
+    <div>
+        <h2>Cricket Achievement</h2>
+
+        <article>
+            <p>
+                Played at Rajasthan State U16 Cricket Championship (2021–22),
+                demonstrating discipline, teamwork, and performance under pressure.
+            </p>
+
+            <p>
+                Runner-Up at Aarohan 2.0 (Inter-IIM Sports Fest).
+            </p>
+
+            <p>
+                Cricket has built my leadership, focus, and resilience.
+            </p>
+        </article>
+    </div>
+
+    <div>
+        <img src="cricket.jpg">
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div>
+        <h2>Skills</h2>
+
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+            </tr>
+            <tr>
+                <td>Excel</td>
+                <td>Intermediate</td>
+            </tr>
+            <tr>
+                <td>PowerPoint</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>Canva</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>AI Prompt Engineering</td>
+                <td>Intermediate</td>
+            </tr>
+        </table>
+    </div>
+
+    <div>
+        <img src="skills.jpg">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div>
+        <h2>Contact</h2>
+        <p>Email: gourishkumawat9@gmail.com</p>
+        <p>Phone: +91 8233393369</p>
+        <p>Location: Jaipur, Rajasthan</p>
+    </div>
+
+    <div>
+        <img src="contact.jpg">
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Gourish Kumawat</p>
+</footer>
+
+</body>
+</html>
